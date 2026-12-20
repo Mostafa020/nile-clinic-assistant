@@ -1,0 +1,17 @@
+[
+  {"q": "Is there parking?", "expect": "free parking"},
+  {"q": "هل يوجد موقف سيارات؟", "expect": "free parking"},
+  {"q": "What is test L-103?", "expect": "L-103"},
+  {"q": "How much is the L-501 test?", "expect": "L-501"},
+  {"q": "How long should I fast before an ultrasound?", "expect": "6 hours"},
+  {"q": "Do you take Allianz insurance?", "expect": "Allianz"},
+  {"q": "كم سعر كشف الأطفال؟", "expect": "Pediatrics"},
+  {"q": "What are your working hours?", "expect": "10:00 to 21:00"},
+  {"q": "Is the clinic wheelchair accessible?", "expect": "الكراسي المتحركة"},
+  {"q": "Can I pay by card?", "expect": "cash and cards"},
+  {"q": "How do I prepare for a blood test?", "expect": "fasting"},
+  {"q": "What should I bring for my child's visit?", "expect": "vaccination card"},
+  {"q": "Do you do LASIK eye surgery?", "expect": null},
+  {"q": "Is there an eye doctor?", "expect": null},
+  {"q": "Do you offer MRI scans?", "expect": null}
+]

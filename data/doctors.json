@@ -1,0 +1,12 @@
+[
+  {"id": 1, "name": "Dr. Mona Adel", "name_ar": "د. منى عادل", "specialty": "dermatology", "specialty_ar": "جلدية", "fee_egp": 400,
+   "schedule": {"sunday": ["17:00", "18:00", "20:00"], "tuesday": ["16:00", "17:00", "18:00"], "thursday": ["17:00", "18:00"]}},
+  {"id": 2, "name": "Dr. Karim Hassan", "name_ar": "د. كريم حسن", "specialty": "pediatrics", "specialty_ar": "أطفال", "fee_egp": 350,
+   "schedule": {"monday": ["10:00", "11:00", "12:00", "17:00", "18:00", "19:00"], "wednesday": ["10:00", "11:00", "12:00"], "saturday": ["17:00", "18:00"]}},
+  {"id": 3, "name": "Dr. Hany Samir", "name_ar": "د. هاني سمير", "specialty": "dentistry", "specialty_ar": "أسنان", "fee_egp": 300,
+   "schedule": {"sunday": ["12:00", "13:00", "14:00"], "tuesday": ["12:00", "13:00", "14:00"], "thursday": ["12:00", "13:00"]}},
+  {"id": 4, "name": "Dr. Laila Farouk", "name_ar": "د. ليلى فاروق", "specialty": "internal medicine", "specialty_ar": "باطنة", "fee_egp": 450,
+   "schedule": {"monday": ["16:00", "17:00", "18:00"], "wednesday": ["16:00", "17:00", "18:00"], "thursday": ["10:00", "11:00", "12:00"]}},
+  {"id": 5, "name": "Dr. Tarek Nabil", "name_ar": "د. طارق نبيل", "specialty": "orthopedics", "specialty_ar": "عظام", "fee_egp": 500,
+   "schedule": {"saturday": ["10:00", "11:00", "12:00"], "tuesday": ["18:00", "19:00", "20:00"]}}
+]
